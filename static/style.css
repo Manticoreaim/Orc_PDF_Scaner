@@ -1,0 +1,48 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+}
+
+.drop-zone {
+    border: 2px dashed #ccc;
+    border-radius: 8px;
+    padding: 40px;
+    text-align: center;
+    cursor: pointer;
+    background-color: #fafafa;
+}
+
+.drop-zone:hover {
+    background-color: #f0f0f0;
+}
+
+#file-list ul, #result-list ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+#file-list li, #result-list li {
+    padding: 5px;
+    border-bottom: 1px solid #eee;
+}
+
+button {
+    padding: 10px 20px;
+    margin-top: 20px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:disabled {
+    background-color: #ccc;
+}
+

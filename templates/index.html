@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>OCR PDF Scanner</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>OCR PDF Scanner</h1>
+
+        <!-- Drag & Drop Zone -->
+        <div id="drop-zone" class="drop-zone">
+            <p>Перетащите PDF-файлы сюда или нажмите для выбора</p>
+            <input type="file" id="file-input" accept=".pdf" multiple hidden>
+        </div>
+
+        <!-- Uploaded Files List -->
+        <div id="file-list">
+            <h3>Загруженные файлы:</h3>
+            <ul id="uploaded-files"></ul>
+        </div>
+
+        <!-- Progress Bar -->
+        <div id="progress-container" style="display:none;">
+            <h3>Обработка...</h3>
+            <progress id="progress-bar" value="0" max="100"></progress>
+            <span id="progress-text">0%</span>
+        </div>
+
+        <!-- Processed Files List -->
+        <div id="result-list" style="display:none;">
+            <h3>Обработанные файлы:</h3>
+            <ul id="processed-files"></ul>
+        </div>
+
+        <!-- Buttons -->
+        <button id="start-btn" disabled>Запустить сканирование</button>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
+

@@ -1,0 +1,8 @@
+Flask==3.0.3
+Pillow==10.4.0
+pdf2image==1.17.0
+PyMuPDF==1.24.9
+pytesseract==0.3.10
+Werkzeug==3.0.4
+gunicorn==23.0.0
+
